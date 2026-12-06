@@ -1,0 +1,46 @@
+image:
+  repository: "" # Required: fill from terraform output -raw ecr_repository_url
+  tag: "lesson-7"
+  pullPolicy: Always
+
+replicaCount: 2
+nameOverride: ""
+fullnameOverride: ""
+
+service:
+  type: LoadBalancer
+  port: 80
+  targetPort: 8000
+
+resources:
+  requests:
+    cpu: "100m"
+    memory: "128Mi"
+  limits:
+    cpu: "500m"
+    memory: "512Mi"
+
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 6
+  targetCPUUtilizationPercentage: 70
+
+# Names are inherited from the lesson-4 Docker Compose application.
+# Non-sensitive variables only: secrets belong in existingSecret.
+config:
+  DJANGO_DEBUG: "False"
+  DJANGO_ALLOWED_HOSTS: "*"  # LAB ONLY: replace with your real LB hostname/domain.
+  POSTGRES_DB: "django_db"
+  POSTGRES_USER: "django_user"
+  POSTGRES_PORT: "5432"
+
+existingSecret: "lesson-7-django-secrets" # Must contain DJANGO_SECRET_KEY and POSTGRES_PASSWORD.
+
+postgresql:
+  enabled: true # Demo-only ephemeral DB. Replace with RDS for durable environments.
+  image: "postgres:16-alpine"
+  storage: "1Gi"
+
+migrations:
+  enabled: true

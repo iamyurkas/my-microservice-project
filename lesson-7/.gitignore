@@ -1,0 +1,17 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+crash.*.log
+backend.tf.off
+backend.tf.bak
+*.hcl.local
+.env
+.env.*
+!.env.example
+*.pem
+*:Zone.Identifier
+# Commit .terraform.lock.hcl after terraform init.
