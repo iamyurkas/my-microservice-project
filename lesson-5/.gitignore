@@ -1,0 +1,14 @@
+# Local Terraform data and temporary artifacts
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+backend.tf.off
+backend.tf.bak
+backend.hcl
+lesson5-state-backup.json
+# Intentionally commit .terraform.lock.hcl after the first terraform init.
