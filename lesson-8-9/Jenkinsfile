@@ -87,5 +87,19 @@ set -eu
                 }
             }
         }
+
+        stage('Update GitOps') {
+            steps {
+                container('git') {
+                    withCredentials([sshUserPrivateKey(
+                        credentialsId: 'gitops-deploy-key',
+                        keyFileVariable: 'GITOPS_KEY'
+                    )]) {
+                        sh 'sh lesson-8-9/ci/update_gitops.sh'
+                    }
+                }
+            }
+        }
+
     }
 }
