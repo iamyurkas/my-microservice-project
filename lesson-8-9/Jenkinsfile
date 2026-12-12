@@ -10,6 +10,11 @@ kind: Pod
 spec:
   serviceAccountName: jenkins-agent
   containers:
+    - name: git
+      image: alpine/git:latest
+      command: ["/bin/sh", "-c"]
+      args: ["sleep 99d"]
+      tty: true
     - name: kaniko
       image: ghcr.io/osscontainertools/kaniko:debug
       command:
@@ -44,6 +49,26 @@ spec:
                     def checkoutInfo = checkout scm
                     env.IMAGE_TAG = checkoutInfo.GIT_COMMIT.take(12)
                     echo "Image tag: ${env.IMAGE_TAG}"
+                }
+            }
+        }
+
+        stage('GitOps SSH Access Test') {
+            steps {
+                container('git') {
+                    withCredentials([sshUserPrivateKey(
+                        credentialsId: 'gitops-deploy-key',
+                        keyFileVariable: 'GITOPS_KEY'
+                    )]) {
+                        sh '''#!/bin/sh
+set +x
+set -eu
+
+export GIT_SSH_COMMAND="ssh -i ${GITOPS_KEY} -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=${WORKSPACE}/lesson-8-9/ci/github_known_hosts"
+
+git ls-remote   git@github.com:iamyurkas/lesson-8-9-gitops.git   refs/heads/main
+'''
+                    }
                 }
             }
         }
