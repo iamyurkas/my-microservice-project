@@ -1,0 +1,66 @@
+pipeline {
+    agent {
+        kubernetes {
+            cloud 'kubernetes'
+            namespace 'jenkins'
+            serviceAccount 'jenkins-agent'
+            yaml '''
+apiVersion: v1
+kind: Pod
+spec:
+  serviceAccountName: jenkins-agent
+  containers:
+    - name: kaniko
+      image: ghcr.io/osscontainertools/kaniko:debug
+      command:
+        - /busybox/sh
+        - -c
+      args:
+        - "sleep 99d"
+      tty: true
+      env:
+        - name: AWS_REGION
+          value: us-west-2
+        - name: AWS_SDK_LOAD_CONFIG
+          value: "true"
+        - name: AWS_EC2_METADATA_DISABLED
+          value: "true"
+'''
+        }
+    }
+
+    options {
+        skipDefaultCheckout(true)
+    }
+
+    environment {
+        ECR_REPOSITORY = '943303375326.dkr.ecr.us-west-2.amazonaws.com/lesson-8-9-django'
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                script {
+                    def checkoutInfo = checkout scm
+                    env.IMAGE_TAG = checkoutInfo.GIT_COMMIT.take(12)
+                    echo "Image tag: ${env.IMAGE_TAG}"
+                }
+            }
+        }
+
+        stage('Build and Push to ECR') {
+            steps {
+                container(name: 'kaniko', shell: '/busybox/sh') {
+                    sh '''#!/busybox/sh
+set -eu
+
+/kaniko/executor \
+  --context="dir://${WORKSPACE}/lesson-8-9/app" \
+  --dockerfile="${WORKSPACE}/lesson-8-9/app/Dockerfile" \
+  --destination="${ECR_REPOSITORY}:${IMAGE_TAG}"
+'''
+                }
+            }
+        }
+    }
+}
