@@ -1,0 +1,9 @@
+------------------------------------------------
+|             DescribeDBParameters             |
++-----------------+-------------------+--------+
+|   ApplyMethod   |       Name        | Value  |
++-----------------+-------------------+--------+
+|  immediate      |  log_statement    |  ddl   |
+|  pending-reboot |  max_connections  |  100   |
+|  immediate      |  work_mem         |  4096  |
++-----------------+-------------------+--------+

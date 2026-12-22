@@ -1,0 +1,18 @@
+-----------------------------------------------
+|             DescribeDBInstances             |
++---------------------+-----------------------+
+|  BackupRetention    |  1                    |
+|  Class              |  db.t4g.micro         |
+|  DeletionProtection |  False                |
+|  Encrypted          |  True                 |
+|  Engine             |  postgres             |
+|  Identifier         |  lesson-db-module-db  |
+|  MultiAZ            |  False                |
+|  ParameterStatus    |  in-sync              |
+|  Public             |  False                |
+|  SecretStatus       |  active               |
+|  Status             |  available            |
+|  Storage            |  20                   |
+|  StorageType        |  gp3                  |
+|  Version            |  18.3                 |
++---------------------+-----------------------+

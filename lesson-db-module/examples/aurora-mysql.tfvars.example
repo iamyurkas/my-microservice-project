@@ -1,0 +1,7 @@
+database = {
+  use_aurora      = true
+  engine          = "mysql"
+  engine_version  = "8.0.mysql_aurora.3.10.3"
+  instance_class  = "db.t4g.medium"
+  multi_az        = false
+}

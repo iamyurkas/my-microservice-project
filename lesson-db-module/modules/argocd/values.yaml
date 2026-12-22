@@ -1,0 +1,6 @@
+# Argo CD installation for lessons 8-9.
+# UI access is restricted to kubectl port-forward.
+
+server:
+  service:
+    type: ClusterIP
