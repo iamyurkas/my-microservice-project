@@ -1,0 +1,32 @@
+aws_region   = "us-west-2"
+project_name = "final-project"
+
+database = {
+  use_aurora              = false
+  engine                  = "postgres"
+  engine_version          = null
+  instance_class          = "db.t4g.micro"
+  multi_az                = false
+
+  database_name           = "appdb"
+  master_username         = "dbadmin"
+
+  allocated_storage       = 20
+  max_allocated_storage   = 100
+  storage_type            = "gp3"
+
+  backup_retention_period = 1
+  deletion_protection     = false
+  skip_final_snapshot     = true
+  apply_immediately       = true
+}
+
+allowed_cidr_blocks        = []
+allowed_security_group_ids = []
+
+kubernetes_version = "1.36"
+
+# Replace with your public IPv4 address followed by /32.
+cluster_public_access_cidrs = ["203.0.113.10/32"]
+
+deploy_application = true

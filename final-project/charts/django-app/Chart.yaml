@@ -1,0 +1,6 @@
+apiVersion: v2
+name: django-app
+description: EKS lab deployment of Django from lesson 4 with HPA, ECR and demonstration PostgreSQL
+type: application
+version: 0.1.0
+appVersion: "1.0"

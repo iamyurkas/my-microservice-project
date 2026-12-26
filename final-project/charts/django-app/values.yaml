@@ -1,0 +1,37 @@
+image:
+  repository: ""
+  tag: "bootstrap"
+  pullPolicy: IfNotPresent
+
+replicaCount: 2
+nameOverride: ""
+fullnameOverride: ""
+
+service:
+  type: ClusterIP
+  port: 80
+  targetPort: 8000
+
+resources:
+  requests:
+    cpu: "100m"
+    memory: "128Mi"
+  limits:
+    cpu: "500m"
+    memory: "512Mi"
+
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 6
+  targetCPUUtilizationPercentage: 70
+
+config:
+  DJANGO_DEBUG: "False"
+  DJANGO_ALLOWED_HOSTS: "localhost,127.0.0.1"
+  POSTGRES_SSLMODE: "require"
+
+existingSecret: "final-project-django-secrets"
+
+migrations:
+  enabled: true

@@ -1,0 +1,5 @@
+apiVersion: v2
+name: argocd-applications
+description: GitOps applications for the final DevOps project
+type: application
+version: 0.1.0

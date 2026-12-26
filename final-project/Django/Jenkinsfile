@@ -1,0 +1,132 @@
+pipeline {
+    agent {
+        kubernetes {
+            cloud 'kubernetes'
+            namespace 'jenkins'
+            serviceAccount 'jenkins-agent'
+            yaml '''
+apiVersion: v1
+kind: Pod
+spec:
+  serviceAccountName: jenkins-agent
+  containers:
+    - name: git
+      image: alpine/git:latest
+      command: ["/bin/sh", "-c"]
+      args: ["sleep 99d"]
+      tty: true
+    - name: python
+      image: python:3.12-slim
+      command: ["/bin/sh", "-c"]
+      args: ["sleep 99d"]
+      tty: true
+      env:
+        - name: DJANGO_SECRET_KEY
+          value: "ci-test-only-key"
+    - name: kaniko
+      image: ghcr.io/osscontainertools/kaniko:debug
+      command:
+        - /busybox/sh
+        - -c
+      args:
+        - "sleep 99d"
+      tty: true
+      env:
+        - name: AWS_REGION
+          value: us-west-2
+        - name: AWS_SDK_LOAD_CONFIG
+          value: "true"
+        - name: AWS_EC2_METADATA_DISABLED
+          value: "true"
+'''
+        }
+    }
+
+    options {
+        skipDefaultCheckout(true)
+        disableConcurrentBuilds()
+    }
+
+    environment {
+        ECR_REPOSITORY = '943303375326.dkr.ecr.us-west-2.amazonaws.com/final-project-django'
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                script {
+                    def checkoutInfo = checkout scm
+                    env.IMAGE_TAG = checkoutInfo.GIT_COMMIT.take(12)
+                    echo "Image tag: ${env.IMAGE_TAG}"
+                }
+            }
+        }
+
+        stage('Test') {
+            steps {
+                container('python') {
+                    sh '''
+set -eu
+cd "${WORKSPACE}/final-project/Django/app"
+
+python -m venv /tmp/django-ci-venv
+. /tmp/django-ci-venv/bin/activate
+
+pip install --no-cache-dir -r requirements.txt
+python manage.py check
+python manage.py test config --verbosity 2
+'''
+                }
+            }
+        }
+
+        stage('GitOps SSH Access Test') {
+            steps {
+                container('git') {
+                    withCredentials([sshUserPrivateKey(
+                        credentialsId: 'gitops-deploy-key',
+                        keyFileVariable: 'GITOPS_KEY'
+                    )]) {
+                        sh '''#!/bin/sh
+set +x
+set -eu
+
+export GIT_SSH_COMMAND="ssh -i ${GITOPS_KEY} -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=${WORKSPACE}/final-project/ci/github_known_hosts"
+
+git ls-remote   git@github.com:iamyurkas/my-microservice-project.git   refs/heads/final-gitops
+'''
+                    }
+                }
+            }
+        }
+
+        stage('Build and Push to ECR') {
+            steps {
+                container(name: 'kaniko', shell: '/busybox/sh') {
+                    sh '''#!/busybox/sh
+set -eu
+
+/kaniko/executor \
+  --context="dir://${WORKSPACE}/final-project/Django" \
+  --dockerfile="${WORKSPACE}/final-project/Django/Dockerfile" \
+  --destination="${ECR_REPOSITORY}:${IMAGE_TAG}"
+'''
+                }
+            }
+        }
+
+        stage('Update GitOps') {
+            steps {
+                container('git') {
+                    withCredentials([sshUserPrivateKey(
+                        credentialsId: 'gitops-deploy-key',
+                        keyFileVariable: 'GITOPS_KEY'
+                    )]) {
+                        sh 'sh final-project/ci/update_gitops.sh'
+                    }
+                }
+            }
+        }
+
+    }
+}

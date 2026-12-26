@@ -1,0 +1,6 @@
+# Argo CD installation for the final DevOps project.
+# UI access is restricted to kubectl port-forward.
+
+server:
+  service:
+    type: ClusterIP

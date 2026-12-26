@@ -1,0 +1,11 @@
+repositories:
+  - name: final-gitops
+    url: https://github.com/iamyurkas/my-microservice-project.git
+
+applications:
+  - name: django
+    project: default
+    repoURL: https://github.com/iamyurkas/my-microservice-project.git
+    targetRevision: final-gitops
+    path: final-project/charts/django-app
+    namespace: django

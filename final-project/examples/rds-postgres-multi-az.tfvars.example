@@ -1,0 +1,7 @@
+database = {
+  use_aurora      = false
+  engine          = "postgres"
+  engine_version  = "18.3"
+  instance_class  = "db.t4g.micro"
+  multi_az = true
+}
