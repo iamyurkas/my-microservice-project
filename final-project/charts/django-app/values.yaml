@@ -1,6 +1,6 @@
 image:
-  repository: ""
-  tag: "bootstrap"
+  repository: "943303375326.dkr.ecr.us-west-2.amazonaws.com/final-project-django"
+  tag: "fb51be70a46d"
   pullPolicy: IfNotPresent
 
 replicaCount: 2
