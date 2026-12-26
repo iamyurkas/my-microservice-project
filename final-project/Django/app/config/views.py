@@ -5,7 +5,7 @@ from django.http import JsonResponse
 def health_check(request):
     return JsonResponse({
         "status": "ok",
-        "version": "final-project-v1"
+        "version": "final-project-v2"
     })
 
 
