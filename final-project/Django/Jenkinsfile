@@ -47,6 +47,10 @@ spec:
         disableConcurrentBuilds()
     }
 
+    triggers {
+        pollSCM("H/2 * * * *")
+    }
+
     environment {
         ECR_REPOSITORY = '943303375326.dkr.ecr.us-west-2.amazonaws.com/final-project-django'
     }
