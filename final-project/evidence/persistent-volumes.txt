@@ -1,0 +1,4 @@
+NAMESPACE    NAME                                                                     STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+jenkins      jenkins                                                                  Bound    pvc-36d734a3-1860-47ad-965b-b3241724060b   8Gi        RWO            gp3            <unset>                 17m
+monitoring   grafana                                                                  Bound    pvc-28d9fbaa-d8be-44a1-81c6-1e841c73b847   4Gi        RWO            gp3            <unset>                 15m
+monitoring   prometheus-monitoring-prometheus-db-prometheus-monitoring-prometheus-0   Bound    pvc-4fd774c3-c9a8-42bd-b8f8-a6ed3ba7c982   5Gi        RWO            gp3            <unset>                 15m

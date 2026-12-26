@@ -1,0 +1,9 @@
+NAME            READY   STATUS    RESTARTS   AGE
+pod/jenkins-0   2/2     Running   0          16m
+
+NAME                    TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)     AGE
+service/jenkins         ClusterIP   172.20.64.70    <none>        8080/TCP    16m
+service/jenkins-agent   ClusterIP   172.20.26.244   <none>        50000/TCP   16m
+
+NAME                       READY   AGE
+statefulset.apps/jenkins   1/1     16m

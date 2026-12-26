@@ -1,0 +1,36 @@
+Sat Dec 26 14:50:58 UTC 2026
+NAME                REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+django-django-app   Deployment/django-django-app   cpu: 151%/70%   2         6         6          16m
+Sat Dec 26 14:51:10 UTC 2026
+NAME                REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+django-django-app   Deployment/django-django-app   cpu: 141%/70%   2         6         6          16m
+Sat Dec 26 14:51:21 UTC 2026
+NAME                REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+django-django-app   Deployment/django-django-app   cpu: 138%/70%   2         6         6          17m
+Sat Dec 26 14:51:32 UTC 2026
+NAME                REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+django-django-app   Deployment/django-django-app   cpu: 138%/70%   2         6         6          17m
+Sat Dec 26 14:51:44 UTC 2026
+NAME                REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+django-django-app   Deployment/django-django-app   cpu: 132%/70%   2         6         6          17m
+Sat Dec 26 14:51:55 UTC 2026
+NAME                REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+django-django-app   Deployment/django-django-app   cpu: 140%/70%   2         6         6          17m
+Sat Dec 26 14:52:06 UTC 2026
+NAME                REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+django-django-app   Deployment/django-django-app   cpu: 141%/70%   2         6         6          17m
+Sat Dec 26 14:52:18 UTC 2026
+NAME                REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+django-django-app   Deployment/django-django-app   cpu: 141%/70%   2         6         6          18m
+Sat Dec 26 14:52:29 UTC 2026
+NAME                REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+django-django-app   Deployment/django-django-app   cpu: 140%/70%   2         6         6          18m
+Sat Dec 26 14:52:40 UTC 2026
+NAME                REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+django-django-app   Deployment/django-django-app   cpu: 136%/70%   2         6         6          18m
+Sat Dec 26 14:52:52 UTC 2026
+NAME                REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+django-django-app   Deployment/django-django-app   cpu: 140%/70%   2         6         6          18m
+Sat Dec 26 14:53:03 UTC 2026
+NAME                REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+django-django-app   Deployment/django-django-app   cpu: 140%/70%   2         6         6          18m

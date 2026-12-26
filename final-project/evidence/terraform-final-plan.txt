@@ -1,0 +1,68 @@
+
+Warning: Deprecated Parameter
+
+The parameter "dynamodb_table" is deprecated. Use parameter "use_lockfile" instead.
+Acquiring state lock. This may take a few moments...
+data.aws_caller_identity.current: Reading...
+data.aws_availability_zones.available: Reading...
+module.rds.data.aws_rds_engine_version.selected: Reading...
+module.vpc.aws_vpc.main: Refreshing state... [id=vpc-0679762253e9aa1c2]
+module.vpc.aws_eip.nat[0]: Refreshing state... [id=eipalloc-0b9cd352461614886]
+aws_iam_role.jenkins_ecr: Refreshing state... [id=final-project-jenkins-ecr-role]
+module.ecr.aws_ecr_repository.main: Refreshing state... [id=final-project-django]
+data.aws_caller_identity.current: Read complete after 0s [id=943303375326]
+data.aws_availability_zones.available: Read complete after 1s [id=us-west-2]
+module.rds.data.aws_rds_engine_version.selected: Read complete after 1s [id=18.3]
+module.rds.aws_db_parameter_group.this: Refreshing state... [id=final-project-db-instance-0d2da51d58389cf86f29cd3fa0]
+aws_iam_role_policy.jenkins_ecr: Refreshing state... [id=final-project-jenkins-ecr-role:final-project-jenkins-ecr-push]
+module.vpc.aws_internet_gateway.main: Refreshing state... [id=igw-0240e2f47451fcbf9]
+module.vpc.aws_subnet.private[2]: Refreshing state... [id=subnet-03b517a4364ede6ee]
+module.vpc.aws_subnet.private[0]: Refreshing state... [id=subnet-0c407f02b5f66f118]
+module.vpc.aws_subnet.private[1]: Refreshing state... [id=subnet-075a98833db573a5f]
+module.vpc.aws_subnet.public[2]: Refreshing state... [id=subnet-0683b996a4596004a]
+module.rds.aws_security_group.this: Refreshing state... [id=sg-07f7de3ec4a696904]
+module.vpc.aws_subnet.public[1]: Refreshing state... [id=subnet-00bb3b9a2cd2f3ec6]
+module.vpc.aws_subnet.public[0]: Refreshing state... [id=subnet-0b5370e2d0b00027a]
+module.vpc.aws_route_table.public: Refreshing state... [id=rtb-0632e4f77e27149d7]
+module.rds.data.aws_subnet.selected[2]: Reading...
+module.rds.data.aws_subnet.selected[0]: Reading...
+module.rds.data.aws_subnet.selected[1]: Reading...
+module.rds.data.aws_subnet.selected[1]: Read complete after 0s [id=subnet-075a98833db573a5f]
+module.rds.data.aws_subnet.selected[2]: Read complete after 0s [id=subnet-03b517a4364ede6ee]
+module.rds.data.aws_subnet.selected[0]: Read complete after 0s [id=subnet-0c407f02b5f66f118]
+module.rds.aws_db_subnet_group.this: Refreshing state... [id=final-project-db-subnets]
+module.vpc.aws_route_table_association.public[2]: Refreshing state... [id=rtbassoc-009cf57b95eef0e36]
+module.vpc.aws_route_table_association.public[1]: Refreshing state... [id=rtbassoc-0decc6fff3af44d7a]
+module.vpc.aws_route_table_association.public[0]: Refreshing state... [id=rtbassoc-0cf5f4e3f8a6a8fed]
+module.vpc.aws_nat_gateway.main[0]: Refreshing state... [id=nat-099ab5f5b60893bcb]
+module.vpc.aws_route_table.private: Refreshing state... [id=rtb-04310aa9440e0efb8]
+module.vpc.aws_route_table_association.private[2]: Refreshing state... [id=rtbassoc-0dbbd0d5b4507bf01]
+module.vpc.aws_route_table_association.private[0]: Refreshing state... [id=rtbassoc-038027dcc2e5c4c36]
+module.vpc.aws_route_table_association.private[1]: Refreshing state... [id=rtbassoc-0d28b68ce76d67d21]
+module.rds.aws_db_instance.this[0]: Refreshing state... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY]
+module.eks.aws_iam_role.node: Refreshing state... [id=final-project-eks-node-role]
+module.eks.aws_iam_role.ebs_csi: Refreshing state... [id=final-project-eks-ebs-csi-role]
+module.eks.aws_iam_role.cluster: Refreshing state... [id=final-project-eks-cluster-role]
+module.eks.aws_iam_role_policy_attachment.cluster: Refreshing state... [id=final-project-eks-cluster-role/arn:aws:iam::aws:policy/AmazonEKSClusterPolicy]
+module.eks.aws_iam_role_policy_attachment.node_worker: Refreshing state... [id=final-project-eks-node-role/arn:aws:iam::aws:policy/AmazonEKSWorkerNodePolicy]
+module.eks.aws_iam_role_policy_attachment.node_cni: Refreshing state... [id=final-project-eks-node-role/arn:aws:iam::aws:policy/AmazonEKS_CNI_Policy]
+module.eks.aws_iam_role_policy_attachment.node_ecr: Refreshing state... [id=final-project-eks-node-role/arn:aws:iam::aws:policy/AmazonEC2ContainerRegistryPullOnly]
+module.eks.aws_iam_role_policy_attachment.ebs_csi: Refreshing state... [id=final-project-eks-ebs-csi-role/arn:aws:iam::aws:policy/service-role/AmazonEBSCSIDriverPolicy]
+module.eks.aws_eks_cluster.main: Refreshing state... [id=final-project-eks]
+aws_vpc_security_group_ingress_rule.rds_from_eks: Refreshing state... [id=sgr-0e39c4d9f74506527]
+module.eks.aws_eks_node_group.main: Refreshing state... [id=final-project-eks:final-project-eks-nodes]
+kubernetes_storage_class_v1.gp3: Refreshing state... [id=gp3]
+module.eks.aws_eks_addon.pod_identity_agent: Refreshing state... [id=final-project-eks:eks-pod-identity-agent]
+module.eks.aws_eks_addon.ebs_csi: Refreshing state... [id=final-project-eks:aws-ebs-csi-driver]
+aws_eks_pod_identity_association.jenkins_ecr: Refreshing state... [id=a-vfov09ikctma02wxi]
+aws_eks_addon.metrics_server: Refreshing state... [id=final-project-eks:metrics-server]
+module.argocd.helm_release.argocd: Refreshing state... [id=argocd]
+module.monitoring.helm_release.monitoring: Refreshing state... [id=monitoring]
+module.jenkins.helm_release.jenkins: Refreshing state... [id=jenkins]
+module.argocd.helm_release.applications[0]: Refreshing state... [id=argocd-applications]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+Releasing state lock. This may take a few moments...

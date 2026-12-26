@@ -1,0 +1,31 @@
+NAME                                                 READY   STATUS    RESTARTS   AGE
+pod/grafana-998c96ff9-qpbx4                          3/3     Running   0          15m
+pod/monitoring-kube-state-metrics-68f6687ff8-m4vcs   1/1     Running   0          15m
+pod/monitoring-operator-67cf998f74-zlhl7             1/1     Running   0          15m
+pod/monitoring-prometheus-node-exporter-fspxw        1/1     Running   0          15m
+pod/monitoring-prometheus-node-exporter-x4lzn        1/1     Running   0          15m
+pod/prometheus-monitoring-prometheus-0               2/2     Running   0          15m
+
+NAME                                          TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)             AGE
+service/grafana                               ClusterIP   172.20.102.187   <none>        80/TCP              15m
+service/monitoring-kube-state-metrics         ClusterIP   172.20.199.79    <none>        8080/TCP            15m
+service/monitoring-operator                   ClusterIP   172.20.144.31    <none>        443/TCP             15m
+service/monitoring-prometheus                 ClusterIP   172.20.133.9     <none>        9090/TCP,8080/TCP   15m
+service/monitoring-prometheus-node-exporter   ClusterIP   172.20.102.207   <none>        9100/TCP            15m
+service/prometheus-operated                   ClusterIP   None             <none>        9090/TCP            15m
+
+NAME                                                 DESIRED   CURRENT   READY   UP-TO-DATE   AVAILABLE   NODE SELECTOR            AGE
+daemonset.apps/monitoring-prometheus-node-exporter   2         2         2       2            2           kubernetes.io/os=linux   15m
+
+NAME                                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/grafana                         1/1     1            1           15m
+deployment.apps/monitoring-kube-state-metrics   1/1     1            1           15m
+deployment.apps/monitoring-operator             1/1     1            1           15m
+
+NAME                                                       DESIRED   CURRENT   READY   AGE
+replicaset.apps/grafana-998c96ff9                          1         1         1       15m
+replicaset.apps/monitoring-kube-state-metrics-68f6687ff8   1         1         1       15m
+replicaset.apps/monitoring-operator-67cf998f74             1         1         1       15m
+
+NAME                                                READY   AGE
+statefulset.apps/prometheus-monitoring-prometheus   1/1     15m

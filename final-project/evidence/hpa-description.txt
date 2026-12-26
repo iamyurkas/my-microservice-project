@@ -1,0 +1,25 @@
+Name:                                                  django-django-app
+Namespace:                                             django
+Labels:                                                <none>
+Annotations:                                           argocd.argoproj.io/tracking-id: django:autoscaling/HorizontalPodAutoscaler:django/django-django-app
+CreationTimestamp:                                     Sat, 26 Dec 2026 14:34:19 +0000
+Reference:                                             Deployment/django-django-app
+Metrics:                                               ( current / target )
+  resource cpu on pods  (as a percentage of request):  135% (135m) / 70%
+Min replicas:                                          2
+Max replicas:                                          6
+Deployment pods:                                       6 current / 6 desired
+Conditions:
+  Type            Status  Reason               Message
+  ----            ------  ------               -------
+  AbleToScale     True    ScaleDownStabilized  recent recommendations were higher than current one, applying the highest recent recommendation
+  ScalingActive   True    ValidMetricFound     the HPA was able to successfully calculate a replica count from cpu resource utilization (percentage of request)
+  ScalingLimited  True    TooManyReplicas      the desired replica count is more than the maximum replica count
+Events:
+  Type     Reason                        Age                  From                       Message
+  ----     ------                        ----                 ----                       -------
+  Normal   SuccessfulRescale             19m                  horizontal-pod-autoscaler  New size: 2; reason: Current number of replicas below Spec.MinReplicas
+  Warning  FailedGetResourceMetric       8m59s (x2 over 19m)  horizontal-pod-autoscaler  failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+  Warning  FailedComputeMetricsReplicas  8m59s (x2 over 19m)  horizontal-pod-autoscaler  invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+  Normal   SuccessfulRescale             4m29s                horizontal-pod-autoscaler  New size: 4; reason: cpu resource utilization (percentage of request) above target
+  Normal   SuccessfulRescale             4m14s                horizontal-pod-autoscaler  New size: 6; reason: cpu resource utilization (percentage of request) above target

@@ -1,0 +1,15 @@
+NAME                                     READY   STATUS    RESTARTS   AGE
+pod/django-django-app-74b84b7496-6h9bg   1/1     Running   0          3m58s
+pod/django-django-app-74b84b7496-tv6ll   1/1     Running   0          3m43s
+
+NAME                        TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)   AGE
+service/django-django-app   ClusterIP   172.20.186.160   <none>        80/TCP    3m58s
+
+NAME                                READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/django-django-app   2/2     2            2           3m58s
+
+NAME                                           DESIRED   CURRENT   READY   AGE
+replicaset.apps/django-django-app-74b84b7496   2         2         2       3m59s
+
+NAME                                                    REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/django-django-app   Deployment/django-django-app   cpu: 1%/70%   2         6         2          3m59s

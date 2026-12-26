@@ -1,0 +1,174 @@
+[33m╷[0m[0m
+[33m│[0m [0m[1m[33mWarning: [0m[0m[1mDeprecated Parameter[0m
+[33m│[0m [0m
+[33m│[0m [0m[0mThe parameter "dynamodb_table" is deprecated. Use parameter "use_lockfile"
+[33m│[0m [0minstead.
+[33m╵[0m[0m
+Acquiring state lock. This may take a few moments...
+[0m[1maws_vpc_security_group_ingress_rule.rds_from_eks: Destroying... [id=sgr-0e39c4d9f74506527][0m[0m
+[0m[1maws_eks_addon.metrics_server: Destroying... [id=final-project-eks:metrics-server][0m[0m
+[0m[1maws_eks_pod_identity_association.jenkins_ecr: Destroying... [id=a-vfov09ikctma02wxi][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Destroying... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY][0m[0m
+[0m[1mkubernetes_storage_class_v1.gp3: Destroying... [id=gp3][0m[0m
+[0m[1maws_eks_pod_identity_association.jenkins_ecr: Destruction complete after 1s[0m
+[0m[1maws_iam_role_policy.jenkins_ecr: Destroying... [id=final-project-jenkins-ecr-role:final-project-jenkins-ecr-push][0m[0m
+[0m[1maws_vpc_security_group_ingress_rule.rds_from_eks: Destruction complete after 1s[0m
+[0m[1mkubernetes_storage_class_v1.gp3: Destruction complete after 1s[0m
+[0m[1maws_iam_role_policy.jenkins_ecr: Destruction complete after 0s[0m
+[0m[1mmodule.ecr.aws_ecr_repository.main: Destroying... [id=final-project-django][0m[0m
+[0m[1maws_iam_role.jenkins_ecr: Destroying... [id=final-project-jenkins-ecr-role][0m[0m
+[0m[1maws_iam_role.jenkins_ecr: Destruction complete after 1s[0m
+[0m[1mmodule.ecr.aws_ecr_repository.main: Destruction complete after 1s[0m
+[0m[1maws_eks_addon.metrics_server: Destruction complete after 3s[0m
+[0m[1mmodule.eks.aws_eks_addon.ebs_csi: Destroying... [id=final-project-eks:aws-ebs-csi-driver][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Still destroying... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY, 00m10s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_addon.ebs_csi: Destruction complete after 9s[0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.ebs_csi: Destroying... [id=final-project-eks-ebs-csi-role/arn:aws:iam::aws:policy/service-role/AmazonEBSCSIDriverPolicy][0m[0m
+[0m[1mmodule.eks.aws_eks_addon.pod_identity_agent: Destroying... [id=final-project-eks:eks-pod-identity-agent][0m[0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.ebs_csi: Destruction complete after 0s[0m
+[0m[1mmodule.eks.aws_iam_role.ebs_csi: Destroying... [id=final-project-eks-ebs-csi-role][0m[0m
+[0m[1mmodule.eks.aws_iam_role.ebs_csi: Destruction complete after 1s[0m
+[0m[1mmodule.eks.aws_eks_addon.pod_identity_agent: Destruction complete after 1s[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Destroying... [id=final-project-eks:final-project-eks-nodes][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Still destroying... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY, 00m20s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 00m10s elapsed][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Still destroying... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY, 00m30s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 00m20s elapsed][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Still destroying... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY, 00m40s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 00m30s elapsed][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Still destroying... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY, 00m50s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 00m40s elapsed][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Still destroying... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY, 01m00s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 00m50s elapsed][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Still destroying... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY, 01m10s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 01m00s elapsed][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Still destroying... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY, 01m20s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 01m10s elapsed][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Still destroying... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY, 01m30s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 01m20s elapsed][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Still destroying... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY, 01m40s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 01m30s elapsed][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Still destroying... [id=db-LDPC5OIZOTS53LF2XYQLM5CQMY, 01m50s elapsed][0m[0m
+[0m[1mmodule.rds.aws_db_instance.this[0]: Destruction complete after 1m53s[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 01m40s elapsed][0m[0m
+[0m[1mmodule.rds.aws_db_subnet_group.this: Destroying... [id=final-project-db-subnets][0m[0m
+[0m[1mmodule.rds.aws_security_group.this: Destroying... [id=sg-07f7de3ec4a696904][0m[0m
+[0m[1mmodule.rds.aws_db_parameter_group.this: Destroying... [id=final-project-db-instance-0d2da51d58389cf86f29cd3fa0][0m[0m
+[0m[1mmodule.rds.aws_db_parameter_group.this: Destruction complete after 1s[0m
+[0m[1mmodule.rds.aws_db_subnet_group.this: Destruction complete after 1s[0m
+[0m[1mmodule.rds.aws_security_group.this: Destruction complete after 2s[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 01m50s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 02m00s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 02m10s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 02m20s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 02m30s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 02m40s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 02m50s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 03m00s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 03m10s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 03m20s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 03m30s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 03m40s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 03m50s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 04m00s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 04m10s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 04m20s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 04m30s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 04m40s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 04m50s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 05m00s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 05m10s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 05m20s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 05m30s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 05m40s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 05m50s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 06m00s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 06m10s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 06m20s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 06m30s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 06m40s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 06m50s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 07m00s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 07m10s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 07m20s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 07m30s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 07m40s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 07m50s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Still destroying... [id=final-project-eks:final-project-eks-nodes, 08m00s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_node_group.main: Destruction complete after 8m8s[0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.node_ecr: Destroying... [id=final-project-eks-node-role/arn:aws:iam::aws:policy/AmazonEC2ContainerRegistryPullOnly][0m[0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.node_cni: Destroying... [id=final-project-eks-node-role/arn:aws:iam::aws:policy/AmazonEKS_CNI_Policy][0m[0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.node_worker: Destroying... [id=final-project-eks-node-role/arn:aws:iam::aws:policy/AmazonEKSWorkerNodePolicy][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Destroying... [id=final-project-eks][0m[0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.node_worker: Destruction complete after 1s[0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.node_cni: Destruction complete after 1s[0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.node_ecr: Destruction complete after 1s[0m
+[0m[1mmodule.eks.aws_iam_role.node: Destroying... [id=final-project-eks-node-role][0m[0m
+[0m[1mmodule.eks.aws_iam_role.node: Destruction complete after 0s[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 00m10s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 00m20s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 00m30s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 00m40s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 00m50s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 01m00s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 01m10s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 01m20s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 01m30s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 01m40s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 01m50s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 02m00s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 02m10s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 02m20s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 02m30s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Still destroying... [id=final-project-eks, 02m40s elapsed][0m[0m
+[0m[1mmodule.eks.aws_eks_cluster.main: Destruction complete after 2m41s[0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.cluster: Destroying... [id=final-project-eks-cluster-role/arn:aws:iam::aws:policy/AmazonEKSClusterPolicy][0m[0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.cluster: Destruction complete after 1s[0m
+[0m[1mmodule.eks.aws_iam_role.cluster: Destroying... [id=final-project-eks-cluster-role][0m[0m
+[0m[1mmodule.eks.aws_iam_role.cluster: Destruction complete after 0s[0m
+[0m[1mmodule.vpc.aws_route_table_association.private[2]: Destroying... [id=rtbassoc-0dbbd0d5b4507bf01][0m[0m
+[0m[1mmodule.vpc.aws_route_table_association.private[0]: Destroying... [id=rtbassoc-038027dcc2e5c4c36][0m[0m
+[0m[1mmodule.vpc.aws_route_table_association.public[2]: Destroying... [id=rtbassoc-009cf57b95eef0e36][0m[0m
+[0m[1mmodule.vpc.aws_route_table_association.public[0]: Destroying... [id=rtbassoc-0cf5f4e3f8a6a8fed][0m[0m
+[0m[1mmodule.vpc.aws_route_table_association.public[1]: Destroying... [id=rtbassoc-0decc6fff3af44d7a][0m[0m
+[0m[1mmodule.vpc.aws_route_table_association.private[1]: Destroying... [id=rtbassoc-0d28b68ce76d67d21][0m[0m
+[0m[1mmodule.vpc.aws_route_table_association.public[0]: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_route_table_association.public[2]: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_route_table_association.private[0]: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_route_table_association.private[1]: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_route_table_association.public[1]: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_route_table.public: Destroying... [id=rtb-0632e4f77e27149d7][0m[0m
+[0m[1mmodule.vpc.aws_route_table_association.private[2]: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_route_table.private: Destroying... [id=rtb-04310aa9440e0efb8][0m[0m
+[0m[1mmodule.vpc.aws_subnet.private[2]: Destroying... [id=subnet-03b517a4364ede6ee][0m[0m
+[0m[1mmodule.vpc.aws_subnet.private[1]: Destroying... [id=subnet-075a98833db573a5f][0m[0m
+[0m[1mmodule.vpc.aws_subnet.private[0]: Destroying... [id=subnet-0c407f02b5f66f118][0m[0m
+[0m[1mmodule.vpc.aws_subnet.private[0]: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_subnet.private[2]: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_subnet.private[1]: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_route_table.public: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_route_table.private: Destruction complete after 2s[0m
+[0m[1mmodule.vpc.aws_nat_gateway.main[0]: Destroying... [id=nat-099ab5f5b60893bcb][0m[0m
+[0m[1mmodule.vpc.aws_nat_gateway.main[0]: Still destroying... [id=nat-099ab5f5b60893bcb, 00m10s elapsed][0m[0m
+[0m[1mmodule.vpc.aws_nat_gateway.main[0]: Still destroying... [id=nat-099ab5f5b60893bcb, 00m20s elapsed][0m[0m
+[0m[1mmodule.vpc.aws_nat_gateway.main[0]: Still destroying... [id=nat-099ab5f5b60893bcb, 00m30s elapsed][0m[0m
+[0m[1mmodule.vpc.aws_nat_gateway.main[0]: Still destroying... [id=nat-099ab5f5b60893bcb, 00m40s elapsed][0m[0m
+[0m[1mmodule.vpc.aws_nat_gateway.main[0]: Still destroying... [id=nat-099ab5f5b60893bcb, 00m50s elapsed][0m[0m
+[0m[1mmodule.vpc.aws_nat_gateway.main[0]: Still destroying... [id=nat-099ab5f5b60893bcb, 01m00s elapsed][0m[0m
+[0m[1mmodule.vpc.aws_nat_gateway.main[0]: Still destroying... [id=nat-099ab5f5b60893bcb, 01m10s elapsed][0m[0m
+[0m[1mmodule.vpc.aws_nat_gateway.main[0]: Destruction complete after 1m11s[0m
+[0m[1mmodule.vpc.aws_internet_gateway.main: Destroying... [id=igw-0240e2f47451fcbf9][0m[0m
+[0m[1mmodule.vpc.aws_eip.nat[0]: Destroying... [id=eipalloc-0b9cd352461614886][0m[0m
+[0m[1mmodule.vpc.aws_subnet.public[0]: Destroying... [id=subnet-0b5370e2d0b00027a][0m[0m
+[0m[1mmodule.vpc.aws_subnet.public[2]: Destroying... [id=subnet-0683b996a4596004a][0m[0m
+[0m[1mmodule.vpc.aws_subnet.public[1]: Destroying... [id=subnet-00bb3b9a2cd2f3ec6][0m[0m
+[0m[1mmodule.vpc.aws_subnet.public[2]: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_subnet.public[1]: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_subnet.public[0]: Destruction complete after 1s[0m
+[0m[1mmodule.vpc.aws_internet_gateway.main: Destruction complete after 2s[0m
+[0m[1mmodule.vpc.aws_vpc.main: Destroying... [id=vpc-0679762253e9aa1c2][0m[0m
+[0m[1mmodule.vpc.aws_eip.nat[0]: Destruction complete after 2s[0m
+[0m[1mmodule.vpc.aws_vpc.main: Destruction complete after 0s[0m
+Releasing state lock. This may take a few moments...
+[0m[1m[32m
+Apply complete! Resources: 0 added, 0 changed, 41 destroyed.[0m

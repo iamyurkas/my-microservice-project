@@ -1,0 +1,2 @@
+NAME                READY   UP-TO-DATE   AVAILABLE   AGE
+django-django-app   6/6     6            6           21m

@@ -1,0 +1,35 @@
+NAME                                                    READY   STATUS    RESTARTS   AGE
+pod/argocd-application-controller-0                     1/1     Running   0          16m
+pod/argocd-applicationset-controller-774c6b4784-zxjpx   1/1     Running   0          16m
+pod/argocd-dex-server-86d48dd96d-g9rkv                  1/1     Running   0          16m
+pod/argocd-notifications-controller-86bc8886d-g85xf     1/1     Running   0          16m
+pod/argocd-redis-755fc7dc8-n8nsw                        1/1     Running   0          16m
+pod/argocd-repo-server-7f9f45cd6c-b2fsl                 1/1     Running   0          16m
+pod/argocd-server-58dbc68979-h7pxr                      1/1     Running   0          16m
+
+NAME                                       TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)             AGE
+service/argocd-application-controller      ClusterIP   None             <none>        <none>              16m
+service/argocd-applicationset-controller   ClusterIP   172.20.30.118    <none>        7000/TCP            16m
+service/argocd-dex-server                  ClusterIP   172.20.4.20      <none>        5556/TCP,5557/TCP   16m
+service/argocd-redis                       ClusterIP   172.20.97.55     <none>        6379/TCP            16m
+service/argocd-repo-server                 ClusterIP   172.20.127.240   <none>        8081/TCP            16m
+service/argocd-server                      ClusterIP   172.20.165.112   <none>        80/TCP,443/TCP      16m
+
+NAME                                               READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/argocd-applicationset-controller   1/1     1            1           16m
+deployment.apps/argocd-dex-server                  1/1     1            1           16m
+deployment.apps/argocd-notifications-controller    1/1     1            1           16m
+deployment.apps/argocd-redis                       1/1     1            1           16m
+deployment.apps/argocd-repo-server                 1/1     1            1           16m
+deployment.apps/argocd-server                      1/1     1            1           16m
+
+NAME                                                          DESIRED   CURRENT   READY   AGE
+replicaset.apps/argocd-applicationset-controller-774c6b4784   1         1         1       16m
+replicaset.apps/argocd-dex-server-86d48dd96d                  1         1         1       16m
+replicaset.apps/argocd-notifications-controller-86bc8886d     1         1         1       16m
+replicaset.apps/argocd-redis-755fc7dc8                        1         1         1       16m
+replicaset.apps/argocd-repo-server-7f9f45cd6c                 1         1         1       16m
+replicaset.apps/argocd-server-58dbc68979                      1         1         1       16m
+
+NAME                                             READY   AGE
+statefulset.apps/argocd-application-controller   1/1     16m
